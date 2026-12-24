@@ -109,10 +109,11 @@ at n_j = 400 and q = 3 at n_j = 1000 agree only within this precision.
 Claims of Sec. 3.2.1 (`exp3_rates.csv`, `exp3_bounds.png`):
 
 - The bound for q = 2 is O(n_j^(-1.75)): fitted exponent −1.75, **reproduced**.
-- "The lower q, the lower the bound, regardless of n_j": **partially reproduced**. It holds over the
-  plotted range, but the exponent −2 + 1/(2q) is more negative for larger q, so the curve for q = 3
-  falls below the one for q = 2 beyond n_j ≈ 1.6 × 10^11 (q = 4 beyond 4.4 × 10^12, q = 5 beyond
-  6.4 × 10^13).
+- "The lower q, the lower the bound, regardless of n_j", over the plotted range up to n_j = 1000:
+  **reproduced**.
+- The same statement for every n_j: **not reproduced**. The exponent −2 + 1/(2q) of Eq. 10 is
+  more negative for larger q, so the curve for q = 3 falls below the one for q = 2 beyond
+  n_j ≈ 1.6 × 10^11 (q = 4 beyond 4.4 × 10^12, q = 5 beyond 6.4 × 10^13).
 
 ## Empirical statistical test of market efficiency on CAC 40, Russell 2000, Perficient stock, and BTC/USD in 2021
 
@@ -185,11 +186,14 @@ Settings fixed by the paper's figures and formulas
 
 Choices the paper leaves open
 
-- A window of n indicators holds n − L pairs of a prefix and the following value, and the prefix
-  probabilities are counts divided by n − L. Dividing by n, or using windows of n pairs, changes
-  individual shares by a few points (`exp4_sensitivity.csv`). In the Kolmogorov-Smirnov
-  experiment, dividing by n does not bring the small-n statistics closer to Fig. 4
-  (`exp2_ks.csv`, column `replication_median_p_over_n`).
+- Sec. 3.2.2 writes p_j^L = n_j/n, but a window of n indicators holds only n − L pairs of a prefix
+  and the following value. The counts are divided by n − L, so that the prefix probabilities sum
+  to one. Dividing by n gives 31.0% instead of 32.3% for CAC 40 at 99% (paper: 31.0%) and 13.2%
+  instead of 14.5% for Perficient at 99% (paper: 15.2%); the other shares are unchanged. Windows
+  of n pairs are a further variant (`exp4_sensitivity.csv`). In the Kolmogorov-Smirnov
+  experiment, dividing by n moves the median at n = 20 from 0.112 to 0.097 (Fig. 4: 0.099) but
+  moves those at n = 40, 60 and 80 further from Fig. 4 (`exp2_ks.csv`, column
+  `replication_median_p_over_n`).
 - Random seed 20221125. The 200 additional sets of trajectories in the Kolmogorov-Smirnov
   experiment are an addition to the paper.
 - Histogram bin widths of the simulated densities are 0.0005 (L = 1) and 0.00002 (L = 2).
