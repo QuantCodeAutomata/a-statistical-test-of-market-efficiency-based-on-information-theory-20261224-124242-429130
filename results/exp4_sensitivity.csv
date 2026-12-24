@@ -1,0 +1,16 @@
+asset,variant,dates,rejected_0.95_pct,rejected_0.99_pct,rejected_0.999_pct
+CAC 40,baseline: p = n_i / (n - L),158,60.1266,32.2785,4.43038
+CAC 40,p = n_i / n,158,60.1266,31.0127,4.43038
+CAC 40,n pairs,157,63.6943,33.121,3.18471
+Russell 2000,baseline: p = n_i / (n - L),152,0,0,0
+Russell 2000,p = n_i / n,152,0,0,0
+Russell 2000,n pairs,151,0,0,0
+Perficient,baseline: p = n_i / (n - L),152,55.9211,14.4737,0
+Perficient,p = n_i / n,152,55.9211,13.1579,0
+Perficient,n pairs,151,58.9404,11.2583,0
+BTC/USD,baseline: p = n_i / (n - L),265,1.88679,0,0
+BTC/USD,p = n_i / n,265,1.88679,0,0
+BTC/USD,n pairs,264,1.51515,0,0
+BTC/USD (Yahoo quotes),baseline: p = n_i / (n - L),265,4.15094,0,0
+BTC/USD (Yahoo quotes),p = n_i / n,265,4.15094,0,0
+BTC/USD (Yahoo quotes),n pairs,264,3.78788,0,0

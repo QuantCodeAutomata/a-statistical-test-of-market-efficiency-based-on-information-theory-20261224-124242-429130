@@ -1,0 +1,8 @@
+L,n,information,gamma_pdf,paper_pdf,gamma_cdf,simulated_cdf,paper_cdf,pdf_verdict,cdf_verdict
+1,100,0,69.3147,69,0,0,0,reproduced,reproduced
+1,100,0.01,34.6574,35,0.5,0.499,0.5,reproduced,reproduced
+1,100,0.06,1.08304,1,0.984375,0.992,,reproduced,
+1,100,0.07,0.541521,,0.992188,0.998,1,,reproduced
+2,4000,0.00036,1019.98,1020,0.263554,0.24,,reproduced,
+2,4000,0.0005,960.906,,0.403426,0.383,0.4,,reproduced
+2,4000,0.0025,18.7677,,0.992254,0.993,0.99,,reproduced

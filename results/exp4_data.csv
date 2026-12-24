@@ -1,0 +1,6 @@
+asset,symbol,data_source,price_days,first_day,last_day,weekend_days,unchanged_closes
+CAC 40,^FCHI,yahoo,258,2021-01-04,2021-12-31,0,0
+Russell 2000,^RUT,yahoo,252,2021-01-04,2021-12-31,0,0
+Perficient,PRFT,massive,252,2021-01-04,2021-12-31,0,0
+BTC/USD,X:BTCUSD,massive,365,2021-01-01,2021-12-31,104,0
+BTC/USD (Yahoo quotes),BTC-USD,yahoo,365,2021-01-01,2021-12-31,104,0

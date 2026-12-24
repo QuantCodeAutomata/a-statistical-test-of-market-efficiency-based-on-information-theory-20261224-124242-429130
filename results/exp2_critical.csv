@@ -1,0 +1,4 @@
+p_value,critical_value,paper_line,verdict,p_value_at_paper_line,valid_from_n,median_valid_from_n,valid_from_n_paper_line,paper_points_valid_from_n
+0.05,0.0427765,0.0384,partially reproduced,0.102077,600,100,600,150
+0.01,0.0512942,0.0433,partially reproduced,0.0456727,400,80,600,100
+0.001,0.0614622,0.0492,partially reproduced,0.0152605,40,60,400,100

@@ -1,0 +1,13 @@
+asset,confidence,rejected_pct,paper_pct,verdict
+CAC 40,0.95,60.1266,60.8,reproduced
+CAC 40,0.99,32.2785,31,reproduced
+CAC 40,0.999,4.43038,4.4,reproduced
+Russell 2000,0.95,0,0,reproduced
+Russell 2000,0.99,0,0,reproduced
+Russell 2000,0.999,0,0,reproduced
+Perficient,0.95,55.9211,57,reproduced
+Perficient,0.99,14.4737,15.2,reproduced
+Perficient,0.999,0,,
+BTC/USD,0.95,1.88679,4.2,not reproduced
+BTC/USD,0.99,0,,
+BTC/USD,0.999,0,,
